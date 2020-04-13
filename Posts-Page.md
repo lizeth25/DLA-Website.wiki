@@ -8,3 +8,22 @@ In order for the Projects page to show a description of the project itself, ther
 
 ### Category
 It is important to set the post as a Project category so that it appears in the Projects page. Additionally, to sort and filter the projects in the navigation bar, additional categories can be selected if appropriate to that post. 
+
+## CSS 
+In order for the featured image to appear as a header add these options to *Additional CSS* option in the theme customizer.
+
+```css
+ul.wp-block-latest-posts.wp-block-latest-posts__list.aligncenter.is-grid.columns-3.has-dates{
+	width: 90%;
+	margin: 0px 0px 0px 0px;
+}
+
+h1.entry-title{
+	background-color:white;
+	display:inline-block;
+	padding:10px;
+}
+.content-area.eleven.columns{
+	width:100%;
+}
+```
