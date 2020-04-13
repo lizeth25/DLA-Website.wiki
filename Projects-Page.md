@@ -1,3 +1,5 @@
+## Setup
+
 The projects page is split into two columns (22% and 78% widths) using Wordpress *Columns* block:
 1. **HTML Code Block** - creates navigation bar
 2. **Recent Posts Block** - displays the recent posts categorized as projects in grid form
@@ -40,3 +42,30 @@ The grid was created using the Wordpress *Recent Posts* block. The following set
    2. Category : Projects
    3. Number of items: 100 
    4. Number of columns : 3
+
+
+## CSS
+The following code can be added to the *Additional CSS* option in the theme customizer to modify the navigation bar view 
+```css
+nav.browse-projects{
+	background-color: #34495e;
+	padding: 1em;
+	color: white;
+}
+nav ul{
+	list-style:none;
+}
+li.nav-header{
+	font-size: 20px;
+	margin: 0px 0px 0px -40px;
+	color: white;
+	padding-top: 10px;
+	padding-bottom: 10px;
+}
+.pt-cv-colsys{
+	margin: 0px 0px 0px 50px;
+}
+a.project-category-links{
+	color:white;
+}
+```
