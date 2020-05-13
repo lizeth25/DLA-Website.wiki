@@ -9,6 +9,9 @@ In order for the Projects page to show a description of the project itself, ther
 ### Category
 It is important to set the post as a Project category so that it appears in the Projects page. Additionally, to sort and filter the projects in the navigation bar, additional categories can be selected if appropriate to that post. 
 
+### Other Customization Options
+Disable comments with the comments toggle
+
 ## CSS 
 In order for the featured image to appear as a header add these options to *Additional CSS* option in the theme customizer.
 
