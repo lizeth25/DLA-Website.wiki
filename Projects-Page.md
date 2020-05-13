@@ -47,25 +47,55 @@ The grid was created using the Wordpress *Recent Posts* block. The following set
 ## CSS
 The following code can be added to the *Additional CSS* option in the theme customizer to modify the navigation bar view 
 ```css
-nav.browse-projects{
+.browse-projects{
 	background-color: #34495e;
 	padding: 1em;
 	color: white;
 }
-nav ul{
-	list-style:none;
+.browse-projects ul{
+		list-style:none;
 }
-li.nav-header{
+.nav-header{
 	font-size: 20px;
 	margin: 0px 0px 0px -40px;
 	color: white;
 	padding-top: 10px;
 	padding-bottom: 10px;
 }
-.pt-cv-colsys{
-	margin: 0px 0px 0px 50px;
+.nav-header a{
+	color:white;
 }
 a.project-category-links{
 	color:white;
+}
+ul.wp-block-latest-posts.wp-block-latest-posts__list.aligncenter.is-grid.columns-3.has-dates{
+	margin: 0px 0px 0px 0px;
+}
+.wp-block-columns.project-page{
+	width:150%;
+}
+
+/* For nav bar displayed in tablets*/
+@media (max-width: 781px) and (min-width: 600px){
+	.browse-projects{
+		width:60%;
+	}
+	.wp-block-column:nth-child(2n).projects-grid-container  {
+			margin-left: -95px;
+			flex-basis: calc(65%)!important;
+    flex-grow: 0;
+	}
+	.wp-block-columns.project-page{
+		width:100%;
+	}
+}
+/* For nav bar displayed in phones*/
+@media (max-width: 599px){
+	.browse-projects{
+		width:85%;
+	}
+	.wp-block-columns.project-page{
+		width:100%;
+	}
 }
 ```
