@@ -7,10 +7,10 @@ The projects page is split into two columns (22% and 78% widths) using Wordpress
 ### Navigation Bar
 ***Adding a Header***
 
-To add a header title, copy the following code inside the first <ul> tags
+To add a header title, copy the following code within the first <ul> tags where ```class="project-nav" ```
 ```html
 <li class="nav-header"> {Header Name}
-   <ul>
+   <ul class="sub-categories">
 
    </ul>
 </li>
@@ -21,7 +21,7 @@ Replace *{Header Name}* with desired name (i.e. Department). Then inside the <ul
 
 Add the following line of code inside the corresponding header
 ```html
-<li><a href="http://llucero.middcreate.net/blog/category/projects/{category-slug}/" class="project-category-links">{Category Name}</a></li>
+<li><a href="http://sites.middlebury.edu/dla/category/projects/{category-slug}/" class="project-category-links">{Category Name}</a></li>
 ```
 where *{category-slug}* is replaced with the appropriate slug for your category (i.e. english) and *{Category Name}* is replaced with the appropriate category name (i.e. English)
 
