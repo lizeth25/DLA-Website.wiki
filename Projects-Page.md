@@ -105,7 +105,8 @@ ul.wp-block-latest-posts.wp-block-latest-posts__list.aligncenter.is-grid.columns
 <nav class="browse-projects">
     <h3 class="project-nav-header">Browse Projects</h3>
     <ul class="project-nav">
-      <li class="nav-header"><a href="http://sites.middlebury.edu/dla/category/projects/featured-projects/"> FEATURED</a></li>             <li class="nav-header"> DEPARTMENTS
+      <li class="nav-header"><a href="http://sites.middlebury.edu/dla/category/projects/featured-projects/"> FEATURED</a></li>
+<li class="nav-header"> DEPARTMENTS
                   <ul class="sub-categories">
                      <li><a href="http://sites.middlebury.edu/dla/category/projects/american-studies/" class="project-category-links">American Studies</a></li>
                      <li><a href="http://sites.middlebury.edu/dla/category/projects/arabic/" class="project-category-links">Arabic</a></li>
