@@ -1,6 +1,9 @@
 ### Note 
+Please make a backup of the site !!! 
+
 This is the theme editor, so whenever making any changes made here, make sure your syntax is correct
 
+Also, check to see if starting code below matches your starting code
 The two files we are working with are ```content-single.php``` and ```single.php```
 
 ### Content-Single Before
