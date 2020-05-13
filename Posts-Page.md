@@ -13,17 +13,47 @@ It is important to set the post as a Project category so that it appears in the 
 In order for the featured image to appear as a header add these options to *Additional CSS* option in the theme customizer.
 
 ```css
-ul.wp-block-latest-posts.wp-block-latest-posts__list.aligncenter.is-grid.columns-3.has-dates{
-	width: 90%;
-	margin: 0px 0px 0px 0px;
+/* CSS below for nav bar displayed in posts along with post page customization*/
+/*Make content area where article is have a width of 68% and the browse projects bar have a width of 25%*/
+.content-area.eleven.columns.project-post{
+	width:68%;
 }
-
-h1.entry-title{
+.five.columns.post-nav{
+	width:25%;
+}
+/*Customizes header for posts that are project*/
+.project-post-title{
 	background-color:white;
 	display:inline-block;
 	padding:10px;
 }
-.content-area.eleven.columns{
+/*Customizes posts that are project display by changing container size for only that post page*/
+@media (max-width: 781px) and (min-width: 600px){
+	.browse-projects.post-nav-container{
+			width: 110%;
+	}
+	.content-area.eleven.columns.project-post{
+		margin-left:30px;
+	}
+}
+/* For nav bar displayed in phones, specifically for the posts page*/
+@media (max-width: 599px){
+	.browse-projects.post-nav-container{
+			width: 100%;
+	}
+	.content-area.eleven.columns.project-post{
+		margin-left:0px;
+		margin-top: 10px;
+		width:100%;
+	}
+	.five.columns.post-nav{
 	width:100%;
+	}
+	.project-post-title{
+		background-color:white;
+		display:inline-block;
+		padding:5px;
+		font-size: 20px;
+	}
 }
 ```
