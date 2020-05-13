@@ -4,6 +4,7 @@ The projects page is split into two columns (22% and 78% widths) using Wordpress
 1. **HTML Code Block** - creates navigation bar
 2. **Recent Posts Block** - displays the recent posts categorized as projects in grid form
 
+It also includes a Legacy Projects recent posts block in the bottom of the page. Projects with the category legacy automatically get added here and the latest posts block can also be customized using the example of Post Grid below. Currently it is set to display at most 6 posts.
 ### Navigation Bar
 ***Adding a Header***
 
