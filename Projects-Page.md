@@ -99,3 +99,52 @@ ul.wp-block-latest-posts.wp-block-latest-posts__list.aligncenter.is-grid.columns
 	}
 }
 ```
+
+### Navigation Bar (for Reference)
+```html
+<nav class="browse-projects">
+    <h3 class="project-nav-header">Browse Projects</h3>
+    <ul class="project-nav">
+      <li class="nav-header"><a href="http://sites.middlebury.edu/dla/category/projects/featured-projects/"> FEATURED</a></li>             <li class="nav-header"> DEPARTMENTS
+                  <ul class="sub-categories">
+                     <li><a href="http://sites.middlebury.edu/dla/category/projects/american-studies/" class="project-category-links">American Studies</a></li>
+                     <li><a href="http://sites.middlebury.edu/dla/category/projects/arabic/" class="project-category-links">Arabic</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/dance/" class="project-category-links">Dance</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/film-media-culture/" class="project-category-links">Film and Media Culture</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/history/" class="project-category-links">History</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/history-of-art-and-architecture/" class="project-category-links">History of Art and Architecture</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/italian/" class="project-category-links">Italian</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/japanese/" class="project-category-links">Japanese</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/music/" class="project-category-links">Music</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/sociology-anthropology/" class="project-category-links">Sociology/ Anthropology</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/political-science/" class="project-category-links">Political Science</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/psychology/" class="project-category-links">Psychology</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/studio-art/" class="project-category-links">Studio Art</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/theater/" class="project-category-links">Theater</a></li>
+                  </ul>
+             </li>
+             <li class="nav-header"> TOOLS/ PLATFORM
+                  <ul class="sub-categories">
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/animation/" class="project-category-links">Animation</a></li>
+                     <li><a href="http://sites.middlebury.edu/dla/category/projects/audio-video-recording/" class="project-category-links">Audio and Video Recording</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/c/" class="project-category-links">C</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/digital-archives/" class="project-category-links">Digital Archives</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/digitization/" class="project-category-links">Digitization</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/filmmaking/" class="project-category-links">Filmmaking</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/middlebury-college-museum-of-art/" class="project-category-links">Middlebury College Museum of Art</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/open-access/" class="project-category-links">Open Access</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/open-sound-control-osc/" class="project-category-links">Open Sound Control (OSC) </a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/r/" class="project-category-links">R</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/scalar/" class="project-category-links">Scalar</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/special-collections-archives/" class="project-category-links">Special Collections Archives</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/text-mining/" class="project-category-links">Text Mining</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/video-conferencing/" class="project-category-links">Video Conferencing</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/video-editing/" class="project-category-links">Video Editing</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/web-scraping/" class="project-category-links">Web Scraping</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/wordpress/" class="project-category-links">WordPress</a></li>
+                    <li><a href="http://sites.middlebury.edu/dla/category/projects/xbox-kinect/" class="project-category-links">Xbox Kinect</a></li>
+                 </ul>
+             </li>
+    </ul>
+  </nav>
+```
